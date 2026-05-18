@@ -1,0 +1,1 @@
+alert('Selamat datang di website saya disini hanya berisi tentang biodata saya')
